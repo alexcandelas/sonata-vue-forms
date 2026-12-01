@@ -1,5 +1,9 @@
 # Sonata Vue Forms
 
+> [!WARNING]
+> **Deprecated:** This project has moved to [sonata-vue-components](https://github.com/alexcandelas/sonata-vue-components).
+
+
 Base form components for [Vue 3](https://vuejs.org) and [Sonata CSS](https://github.com/alexcandelas/sonata).
 
 ## Instalation
